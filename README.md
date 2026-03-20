@@ -1,14 +1,11 @@
 # 🛡️ Insurix – AI-Powered Income Protection for Gig Workers
 
-<div align="center">
-
+<div align="centre">
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)
-
 **"Protecting Every Delivery, Powered by AI"**
 
 *An AI-powered parametric insurance platform that protects delivery partners from income loss by automatically detecting disruptions and triggering instant payouts.*
@@ -351,15 +348,9 @@ Insurix-DevTrails/
 ## 🎬 Demo Video
 
 > 📹 [Watch the 2-minute walkthrough](#) *(link to be added)*
-
-**Video Script:**
-- **0:00–0:20** — Problem: Gig workers lose 20–30% income to disruptions
-- **0:20–1:00** — Solution: AI-powered parametric insurance with weekly pricing
-- **1:00–2:00** — Live demo: Onboarding → Dashboard → Simulate Rain → Instant Payout
-
 ---
 
-## 🏆 Why Insurix Wins
+## Why Insurix ?
 
 | Criteria | Our Approach |
 |----------|-------------|
@@ -374,18 +365,11 @@ Insurix-DevTrails/
 
 ## 👥 Team
 
-| Name | Role |
-|------|------|
-| Team Member 1 | Full Stack Development |
-| Team Member 2 | AI/ML Engineering |
-| Team Member 3 | Product & Design |
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
-
+| BHANU PRAKASH ALLURI |
+| VADLAPATLA KRISHNA ΜΟΗΑΝ |
+| KANAGALA HARSHAVARDHAN |
+| DHANEKULA HEMANTH KUMAR |
+| KATHARI GIRISH KUMAR |
 ---
 
 <div align="center">
